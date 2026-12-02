@@ -139,10 +139,10 @@ github.com/openmcp-project/cluster-provider-gardener/api v0.16.6 h1:oPTCVoHPxrE/
 github.com/openmcp-project/cluster-provider-gardener/api v0.16.6/go.mod h1:+pDjaznSBgSU3lJnlEyPwb6Onp07Ik4fQ+Fy05fopnc=
 github.com/openmcp-project/control-plane-operator v0.5.9 h1:dC/Tl0Z4wbxo1q4xQnBhLfjX0651ZHUKw/N3F1fq4g8=
 github.com/openmcp-project/control-plane-operator v0.5.9/go.mod h1:4A9WtpPnKJ1E+KwcgZymqnOH4d5NhfllyJkdaGAAglE=
-github.com/openmcp-project/controller-utils v0.34.0 h1:VKbxGtt8T7ojnCqcAcQEdzBCkSjxdC2N34rzPN2a8FI=
-github.com/openmcp-project/controller-utils v0.34.0/go.mod h1:C7EAh6pdVGXg4NaaZsZ1kHxNEPyk7RH4O9cShLWcnII=
-github.com/openmcp-project/controller-utils/api v0.34.0 h1:msyFihc8B1lwiyJd15iMPmD7qaE9cfGYyrOsffNuG9I=
-github.com/openmcp-project/controller-utils/api v0.34.0/go.mod h1:RD+e6KSYWNLB61GCdn4MUedYugxOM9+1XrE0wnw6srs=
+github.com/openmcp-project/controller-utils v0.35.0 h1:0ZnHIkwKRAK8tHywXkkHPnkvxVkBm6zxdHVFg4QWphw=
+github.com/openmcp-project/controller-utils v0.35.0/go.mod h1:K8ustN4fXrtv4uM4hWe5205xZriiwigybfPoDictLRk=
+github.com/openmcp-project/controller-utils/api v0.35.0 h1:RtgQmRJPz+VqY30yeeoscG6zABYAWaEYD4tLi2mI4EM=
+github.com/openmcp-project/controller-utils/api v0.35.0/go.mod h1:RD+e6KSYWNLB61GCdn4MUedYugxOM9+1XrE0wnw6srs=
 github.com/openmcp-project/landscaper-service v1.4.6 h1:YQoK7TBO/RJjcQwfye6N1DquGfZuMLedfgwws1fqIRE=
 github.com/openmcp-project/landscaper-service v1.4.6/go.mod h1:DUbFaEhtBpGRbiqRcG4B3TWqC3s4NliD2CTiyQHgZxI=
 github.com/openmcp-project/landscaper/apis v1.4.6 h1:RFxxTeSa1B2u87wRcoJ3mZ+xMGfzMbyg0ynCV6CpA0w=
