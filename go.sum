@@ -149,10 +149,10 @@ github.com/openmcp-project/landscaper/apis v1.4.6 h1:RFxxTeSa1B2u87wRcoJ3mZ+xMGf
 github.com/openmcp-project/landscaper/apis v1.4.6/go.mod h1:8EwxD5tMuZHB9Muza0/bMtJqGWWbURZsQF4EsGYM1X0=
 github.com/openmcp-project/landscaper/legacy-component-spec/bindings-go v1.4.6 h1:F5hYe+KNZjYFUFIP+w7OK/NJwazl7U8ke+Vq0cGTmiQ=
 github.com/openmcp-project/landscaper/legacy-component-spec/bindings-go v1.4.6/go.mod h1:DbQQMMPA5gQacczRi2mH8h3zi0CiqR7gAOlrZipX924=
-github.com/openmcp-project/openmcp-operator/api v1.4.5 h1:voi/0DxnbEvyn13mMPW+5Bzac9+pE2P9r+21LYCX5R0=
-github.com/openmcp-project/openmcp-operator/api v1.4.5/go.mod h1:CV+5zOszLVPMinTPIISUHjc4eVmS2P6+aGkEQAmO2O4=
-github.com/openmcp-project/openmcp-operator/lib v1.4.5 h1:tI6eQn5n92khVRHMx4O98bl9qsAPyuTMlECY2rlyhs8=
-github.com/openmcp-project/openmcp-operator/lib v1.4.5/go.mod h1:nwolIO5vqfC2nUfALmqVYF7nTAJarb8ju9RZhUohpwY=
+github.com/openmcp-project/openmcp-operator/api v1.4.6 h1:hcUsBrtLPyy+2ZhYFraoR9QzfEkXBJzaDMb/mDnn/qU=
+github.com/openmcp-project/openmcp-operator/api v1.4.6/go.mod h1:kVY8EWmIlfoTWK9ZO0CfYY3tPIqCB8FKSL6+R0WBDSo=
+github.com/openmcp-project/openmcp-operator/lib v1.4.6 h1:XfM+Eh0Cq+n/RHJe50n6t2Pbwak62CslvERfE1HWcd8=
+github.com/openmcp-project/openmcp-operator/lib v1.4.6/go.mod h1:5d4LJtqAn4Bg+SBWh4/t27lasl2GDzj0x2egwVxOqcA=
 github.com/openmcp-project/service-provider-landscaper v1.4.1 h1:4IZMiay7t+s77QrfRNrG3RDtNFO3NJ0Rn4el7FJm5PI=
 github.com/openmcp-project/service-provider-landscaper v1.4.1/go.mod h1:TsjmESXD0+yPaZAy8RGBGxwszgPsB/OjLnKcMWTDlNY=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=

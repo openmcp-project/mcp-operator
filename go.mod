@@ -19,8 +19,8 @@ require (
 	github.com/openmcp-project/controller-utils v0.35.0
 	github.com/openmcp-project/landscaper-service v1.4.6
 	github.com/openmcp-project/mcp-operator/api v0.58.7
-	github.com/openmcp-project/openmcp-operator/api v1.4.5
-	github.com/openmcp-project/openmcp-operator/lib v1.4.5
+	github.com/openmcp-project/openmcp-operator/api v1.4.6
+	github.com/openmcp-project/openmcp-operator/lib v1.4.6
 	github.com/openmcp-project/service-provider-landscaper v1.4.1
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
