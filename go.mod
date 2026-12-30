@@ -1,6 +1,6 @@
 module github.com/openmcp-project/mcp-operator
 
-go 1.27.3
+go 1.27.4
 
 replace github.com/openmcp-project/mcp-operator/api => ./api
 
@@ -14,22 +14,22 @@ require (
 	github.com/apparentlymart/go-cidr v1.1.1
 	github.com/onsi/ginkgo/v2 v2.40.2
 	github.com/onsi/gomega v1.47.4
-	github.com/openmcp-project/cluster-provider-gardener/api v0.16.6
-	github.com/openmcp-project/control-plane-operator v0.5.9
+	github.com/openmcp-project/cluster-provider-gardener/api v0.18.0
+	github.com/openmcp-project/control-plane-operator v0.5.10
 	github.com/openmcp-project/controller-utils v0.35.0
 	github.com/openmcp-project/landscaper-service v1.4.6
 	github.com/openmcp-project/mcp-operator/api v0.58.7
-	github.com/openmcp-project/openmcp-operator/api v1.4.6
-	github.com/openmcp-project/openmcp-operator/lib v1.4.6
+	github.com/openmcp-project/openmcp-operator/api v1.5.0
+	github.com/openmcp-project/openmcp-operator/lib v1.5.0
 	github.com/openmcp-project/service-provider-landscaper v1.4.1
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
 	github.com/stretchr/testify v1.12.1
 	gopkg.in/yaml.v3 v3.0.1
-	k8s.io/api v0.37.3
+	k8s.io/api v0.37.4
 	k8s.io/apiextensions-apiserver v0.37.3
-	k8s.io/apimachinery v0.37.3
-	k8s.io/client-go v0.37.3
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.37.4
 	k8s.io/utils v0.0.0-20261209134722-0fdc4ec4e9cd
 	sigs.k8s.io/controller-runtime v0.25.3
 	sigs.k8s.io/yaml v1.6.0
@@ -39,18 +39,18 @@ require (
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cenkalti/backoff/v7 v7.0.3 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
-	github.com/crossplane/crossplane/apis/v2 v2.4.3 // indirect
+	github.com/crossplane/crossplane/apis/v2 v2.5.0 // indirect
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
 	github.com/emicklei/go-restful/v3 v3.14.0 // indirect
 	github.com/evanphx/json-patch/v5 v5.9.11 // indirect
-	github.com/fluxcd/helm-controller/api v1.7.1 // indirect
+	github.com/fluxcd/helm-controller/api v1.7.2 // indirect
 	github.com/fluxcd/pkg/apis/acl v0.12.0 // indirect
 	github.com/fluxcd/pkg/apis/kustomize v1.23.0 // indirect
-	github.com/fluxcd/pkg/apis/meta v1.38.0 // indirect
-	github.com/fluxcd/source-controller/api v1.10.1 // indirect
+	github.com/fluxcd/pkg/apis/meta v1.40.0 // indirect
+	github.com/fluxcd/source-controller/api v1.10.2 // indirect
 	github.com/fsnotify/fsnotify v1.10.1 // indirect
 	github.com/fxamacker/cbor/v2 v2.9.6 // indirect
-	github.com/gardener/gardener/pkg/apis v1.155.1 // indirect
+	github.com/gardener/gardener/pkg/apis v1.155.2 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-logr/zapr v1.3.0 // indirect
@@ -108,7 +108,7 @@ require (
 	golang.org/x/exp v0.0.0-20261113113407-e3970619a1a4 // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
-	golang.org/x/oauth2 v0.37.0 // indirect
+	golang.org/x/oauth2 v0.38.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/term v0.49.0 // indirect
