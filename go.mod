@@ -13,7 +13,7 @@ require (
 	github.com/alitto/pond/v2 v2.7.3
 	github.com/apparentlymart/go-cidr v1.1.1
 	github.com/onsi/ginkgo/v2 v2.40.2
-	github.com/onsi/gomega v1.47.4
+	github.com/onsi/gomega v1.47.6
 	github.com/openmcp-project/cluster-provider-gardener/api v0.16.6
 	github.com/openmcp-project/control-plane-operator v0.5.9
 	github.com/openmcp-project/controller-utils v0.35.0
