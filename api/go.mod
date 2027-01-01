@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/onsi/ginkgo/v2 v2.40.2
-	github.com/onsi/gomega v1.47.4
+	github.com/onsi/gomega v1.47.6
 	github.com/openmcp-project/controller-utils v0.35.0
 	k8s.io/api v0.37.3
 	k8s.io/apiextensions-apiserver v0.37.3
